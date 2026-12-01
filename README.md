@@ -15,6 +15,7 @@ I like to play FNF, but I don't have a lot of modding experience.
 
 ## Certifications
 - Craftsman Programming
+- SQL Developer
 
 ## Coding Convention
 - Type: PascalCase
