@@ -12,6 +12,7 @@ I like to play FNF, but I don't have a lot of modding experience.
 
 ## Achievements
 - solved.ac: Gold 5
+- TOPCIT Score (Current): 665
 
 ## Certifications
 - Craftsman Programming
