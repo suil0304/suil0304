@@ -46,9 +46,9 @@ I like to play FNF, but I don't have a lot of modding experience.
 - Refactoring: proactive
 
 ## Languages
-📈는 숙련도가 일정 수준 이상이기에 바로 사용은 가능한 경우에 붙습니다.<br/>
-✅는 실제로 자주 사용하는 것에 붙습니다.<br/>
-👑는 가장 자주 사용하는 것에 붙습니다.
+📈 is attached to what I have enough experience with to use right away.<br/>
+✅ is attached to what I usally use.<br/>
+👑 is attached to the most used programming language.
 
 <h3 style="display: flex; flex-direction: row;">C <img src="https://skillicons.dev/icons?i=c" width="24" style="margin-left: 4px;" /></h3>
 Algorithm solving only
@@ -104,8 +104,8 @@ And it is essential, too.
 - Window Functions
 
 ## Tech Stack & Libraries
-📈는 숙련도가 일정 수준 이상이기에 바로 사용은 가능한 경우에 붙습니다.<br/>
-✅는 실제로 자주 사용하는 것에 붙습니다.<br/>
+📈 is attached to what I have enough experience with to use right away.<br/>
+✅ is attached to what I usally use.<br/>
 
 ### FE
 <ul>
